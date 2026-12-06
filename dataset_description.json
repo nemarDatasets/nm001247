@@ -1,0 +1,27 @@
+{
+  "Name": "Separating Slow and Fast Sleep Spindles",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Roy Cox"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.4905677.v1",
+      "URL": "https://figshare.com/articles/dataset/Separating_Slow_and_Fast_Sleep_Spindles/4905677"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.sleep.2017.11.212",
+    "https://figshare.com/articles/dataset/Separating_Slow_and_Fast_Sleep_Spindles/4905677",
+    "https://doi.org/10.1016/j.sleep.2019.11.1104",
+    "https://doi.org/10.1016/s1388-2457(00)00374-6",
+    "https://doi.org/10.1101/113373",
+    "https://doi.org/10.3389/fnhum.2017.00433",
+    "https://doi.org/10.5665/sleep.1290",
+    "https://doi.org/10.6084/m9.figshare.4905677"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
