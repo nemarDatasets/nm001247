@@ -1,0 +1,107 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Roy Cox": {
+      "orcid": "0000-0002-3667-9049"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.4905677.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.sleep.2017.11.212",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.sleep.2019.11.1104",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/s1388-2457(00)00374-6",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1101/113373",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/fnhum.2017.00433",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5665/sleep.1290",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.4905677",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001247",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001247",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Separating Slow and Fast Sleep Spindles",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.70 GB (14 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset provides multichannel sleep EEG recordings from three subjects, separated into N2 and N3 sleep stages, sampled at 400 Hz. It accompanies Matlab code demonstrating slow and fast sigma (sleep spindle) peak detection using generalized eigendecomposition. The data are a BIDS conversion of a figshare release, with signals rewritten from EEGLAB to BrainVision format.",
+  "methods_description": "Multichannel sleep EEG recordings (Brain Products device, 400 Hz) from three subjects, split into N2 and N3 sleep stages. Original EEGLAB .set files were converted to float32 BrainVision format using MNE-Python and pybv, preserving signal values to float32 precision.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sleep spindles"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "slow and fast spindles"
+    },
+    {
+      "term": "generalized eigendecomposition"
+    },
+    {
+      "term": "sigma peak detection"
+    }
+  ],
+  "source_hash": "72e855175faae2c823ea55fa9b98935b2fb44dcc0a1e55a5bab7694b2e158f0a"
+}
