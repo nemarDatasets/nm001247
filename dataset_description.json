@@ -27,5 +27,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study protocol was approved by the Partners Human Research Committee. All subjects gave written informed consent in accordance with the Declaration of Helsinki and were compensated monetarily for their participation. Sharing of de-identified data was exempted from ethical approval and was covered by the informed consent procedure."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001247"
 }
