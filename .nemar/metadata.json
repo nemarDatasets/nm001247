@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Separating Slow and Fast Sleep Spindles",
-  "description": "Example sleep EEG recordings from three subjects, split into N2 and N3 sleep, accompanying Matlab code for separating slow and fast sleep spindles. The code detects slow and fast sigma peaks using generalized eigendecomposition. This BIDS conversion contains 6 recordings sampled at 400 Hz, rewritten as BrainVision files from the original EEGLAB format.",
-  "methods_description": "Multichannel sleep EEG was recorded at 400 Hz and originally stored in EEGLAB format, separately for N2 and N3 sleep. For this BIDS release the recordings were converted to float32 BrainVision files with MNE-Python and pybv. Sigma peak detection uses generalized eigendecomposition, implemented in the accompanying Matlab script.",
+  "description": "Multichannel sleep EEG recordings from three subjects, separated into N2 and N3 sleep stages, accompanying MATLAB code for detecting slow and fast sigma (sleep spindle) peaks using generalized eigendecomposition. The data are a BIDS conversion of a figshare release, with EEGLAB recordings rewritten as BrainVision format. It supports research on individual differences in the frequency and topography of slow and fast sleep spindles.",
+  "methods_description": "Multichannel sleep EEG was originally stored in EEGLAB format and sampled at 400 Hz, with N2 and N3 recordings kept separate. For this BIDS release the recordings were converted to float32 BrainVision files using MNE-Python and pybv. Slow and fast sigma peaks are detected with the provided MATLAB code, which uses generalized eigendecomposition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,21 +16,21 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep spindles"
     },
     {
-      "term": "sleep spindles"
+      "term": "sleep"
     },
     {
       "term": "generalized eigendecomposition"
     },
     {
-      "term": "sigma oscillations"
+      "term": "NREM sleep"
     },
     {
-      "term": "N2 and N3 sleep"
+      "term": "Sleep Stages",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
     }
   ],
   "related_identifiers": [
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7e303b21231f3fea86e41c844cd4d945021d3c0080742d5e6b7d180db3f06f58"
+  "source_hash": "22664bd39af89cdad412463c3950ddebac802a73256c1bfae728cfa286c15278"
 }
