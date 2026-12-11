@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.4905677.v1",
-      "URL": "https://figshare.com/articles/dataset/Separating_Slow_and_Fast_Sleep_Spindles/4905677"
+      "URL": "https://figshare.com/articles/dataset/Separating_Slow_and_Fast_Sleep_Spindles/4905677/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -22,6 +23,9 @@
     "https://doi.org/10.5665/sleep.1290",
     "https://doi.org/10.6084/m9.figshare.4905677"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The study protocol was approved by the Partners Human Research Committee. All subjects gave written informed consent in accordance with the Declaration of Helsinki and were compensated monetarily for their participation. Sharing of de-identified data was exempted from ethical approval and was covered by the informed consent procedure."
+  ]
 }

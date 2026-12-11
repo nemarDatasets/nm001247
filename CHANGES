@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport files in regular Git.
+  - Pin SourceDatasets Version (1) and add verbatim Partners Human Research Committee ethics approval from doi:10.3389/fnhum.2017.00433.
+  - Generate 4-file regular-Git derivatives/neuralreport/ QC outputs, remove templated wording, and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +13,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Separating Slow and Fast Sleep Spindles (DOI 10.6084/m9.figshare.4905677.v1): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Separating Slow and Fast Sleep Spindles (DOI 10.6084/m9.figshare.4905677.v1): initial NEMAR BIDS conversion.

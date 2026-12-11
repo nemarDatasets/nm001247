@@ -13,7 +13,7 @@ This BIDS dataset contains 6 recordings (6 EEGLAB) from 3 subject labels, 5.5 h 
 Roy Cox. "Separating Slow and Fast Sleep Spindles". https://figshare.com/articles/dataset/Separating_Slow_and_Fast_Sleep_Spindles/4905677. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
 
 ## Source
-Upstream record: Separating Slow and Fast Sleep Spindles, https://doi.org/10.6084/m9.figshare.4905677.v1 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: Separating Slow and Fast Sleep Spindles, https://doi.org/10.6084/m9.figshare.4905677.v1 (version 1, CC-BY-4.0), retrieved 2026-12-06.
 Associated publication: https://doi.org/10.1016/j.sleep.2017.11.212
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 3 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
@@ -32,7 +32,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics approvals recorded in dataset_description.json (from Cox et al., Front. Hum. Neurosci. 2017, doi:10.3389/fnhum.2017.00433): Approved by the Partners Human Research Committee; written informed consent obtained from all subjects; sharing of de-identified data exempted and covered by consent.
 
 ## At a glance
 
@@ -44,4 +44,4 @@ The Figshare API record states no licence; the licence of this deposit (CC-BY-4.
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+From Cox et al. (2017, Frontiers in Human Neuroscience, doi:10.3389/fnhum.2017.00433): The study protocol was approved by the Partners Human Research Committee. All subjects gave written informed consent in accordance with the Declaration of Helsinki and were compensated monetarily for their participation. Sharing of de-identified data was exempted from ethical approval and was covered by the informed consent procedure.
